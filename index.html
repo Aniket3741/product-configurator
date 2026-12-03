@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Canopy Configurator</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif;color:#1c1c1c}
+.app{display:grid;grid-template-columns:1fr 360px;height:100vh}
+.stage{display:grid;grid-template-rows:1fr 1fr;min-height:0}
+.panel{padding:12px;overflow:auto;border-left:1px solid #ddd;background:#fafafa}
+.pane{position:relative;min-height:0;background:#eef0f3;display:flex;align-items:center;justify-content:center;padding:8px}
+.pane h4{position:absolute;top:6px;left:10px;margin:0;font-size:12px;color:#666}
+.pane canvas{max-width:100%;max-height:100%;background:#fff;box-shadow:0 1px 6px #0003;touch-action:none}
+button,select,input{font:inherit}button{padding:6px 10px;margin:2px;cursor:pointer}
+.tabs button.on{background:#111;color:#fff}.row{margin:10px 0}.total{font-size:22px;font-weight:700}
+.primary{width:100%;padding:10px;background:#e4572e;color:#fff;border:0;border-radius:4px}
+@media(max-width:800px){.app{grid-template-columns:1fr;height:auto}.stage{height:80vh}.panel{border:0}}
+</style></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
